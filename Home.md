@@ -2,7 +2,7 @@ Nosso Grupo foi responsabilizado de fazer uma Webapi para disciplinas usando atr
 
 ***
 
-![Swagger](WebApiColaborativoImagem1.png)
+![Swagger](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebApiColaborativoImagem1.png)
 
 ![](https://drive.google.com/drive/folders/1RasyCioPgs_-uY7gAmpQmXKlXgWTWA1H?usp=sharing)
 
