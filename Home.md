@@ -1,9 +1,12 @@
+# Projeto WebAPI Colaborativo Disciplinas
+
 Nosso Grupo foi responsabilizado de fazer uma Webapi para disciplinas usando atributos: id, nome, curso, carga horaria e professor que leciona. A linguagem sendo usada é C# com implementação na Controller as funções: GET, POST, PUT, DELETE. Além disso foi requisitado uso de swagger para descrever APIs RESTful expressas usando JSON com um teste de framework XUnit e Moq para cada função criada na Model.
+
 Professor Pedro solicitou a implementação de 3 issues no projeto, conforme abaixo:
  
-1 - Adicionar a Classe Professor
-2 - Criar a Controller do Professor para localizar a Gradução por Id. 
-3 - Teste Unitário
+1. Adicionar a Classe Professor 
+2. Criar a Controller do Professor para localizar a Gradução por Id. 
+3. Teste Unitário
 
 ***
 
