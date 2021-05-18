@@ -11,30 +11,29 @@ Professor Pedro solicitou a implementação de 3 issues no projeto, conforme aba
 ***
 
 Swagger
-
-![Swagger](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebApiColaborativoImagem1.png)
+https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/Imagens/WebAPIColaborativoImagem2.png
 
 Listagem de Disciplinas (GET "/api/Disciplina")
 
-![Swagger Get Disciplinas](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem2.png)
+![Swagger Get Disciplinas](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/WebAPIColaborativoImagem2.png)
 
 Passo para buscar a graduação do professor
 
 Primeiro, conforme a imagem abaixo, clique em GET / api/Professor/graduacao/{id}. 
 
-![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebApiColaborativoImagem3.png)
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/WebApiColaborativoImagem3.png)
 
 Logo que aparecer a imagem abaixo, clique em Try it out. 
 
-![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem4.png)
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/WebAPIColaborativoImagem4.png)
 
 E depois digite o Id do professor para buscar a graduação do mesmo. 
 
-![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebApiColaborativoImagem5.png)
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/WebApiColaborativoImagem5.png)
 
 Assim que informar o Id e clicar em Executar o resultado será exibido conforme imagem abaixo. 
 
-![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem6.png)
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/WebAPIColaborativoImagem6.png)
 
 
 
