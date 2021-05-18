@@ -27,11 +27,12 @@ Logo que aparecer a imagem abaixo, clique em Try it out.
 
 E depois digite o Id do professor para buscar a graduação do mesmo. 
 
-![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem5.png)
+![](![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem5.png))
 
 Assim que informar o Id e clicar em Executar o resultado será exibido conforme imagem abaixo. 
 
-![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem5.png)
+![](![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem6.png))
+
 
 
 > Atividade
