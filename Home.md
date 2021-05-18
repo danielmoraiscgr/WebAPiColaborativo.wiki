@@ -1,4 +1,9 @@
 Nosso Grupo foi responsabilizado de fazer uma Webapi para disciplinas usando atributos: id, nome, curso, carga horaria e professor que leciona. A linguagem sendo usada é C# com implementação na Controller as funções: GET, POST, PUT, DELETE. Além disso foi requisitado uso de swagger para descrever APIs RESTful expressas usando JSON com um teste de framework XUnit e Moq para cada função criada na Model.
+Professor Pedro solicitou a implementação de 3 issues no projeto, conforme abaixo:
+ 
+1 - Adicionar a Classe Professor
+2 - Criar a Controller do Professor para localizar a Gradução por Id. 
+3 - Teste Unitário
 
 ***
 
@@ -10,8 +15,24 @@ Listagem de Disciplinas (GET "/api/Disciplina")
 
 ![Swagger Get Disciplinas](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem2.png)
 
+Passo para buscar a graduação do professor
 
-![](https://drive.google.com/drive/folders/1RasyCioPgs_-uY7gAmpQmXKlXgWTWA1H?usp=sharing)
+Primeiro, conforme a imagem abaixo, clique em GET / api/Professor/graduacao/{id}. 
+
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebApiColaborativoImagem3.png)
+
+Logo que aparecer a imagem abaixo, clique em Try it out. 
+
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem4.png)
+
+E depois digite o Id do professor para buscar a graduação do mesmo. 
+
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem5.png)
+
+Assim que informar o Id e clicar em Executar o resultado será exibido conforme imagem abaixo. 
+
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/main/WebAPIColaborativoImagem5.png)
+
 
 > Atividade
 
