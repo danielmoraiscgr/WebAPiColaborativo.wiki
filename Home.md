@@ -11,11 +11,11 @@ Professor Pedro solicitou a implementação de 3 issues no projeto, conforme aba
 ***
 
 Swagger
-https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/Imagens/WebAPIColaborativoImagem2.png
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/Imagens/WebApiColaborativoImagem1.png)
 
 Listagem de Disciplinas (GET "/api/Disciplina")
 
-![Swagger Get Disciplinas](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/WebAPIColaborativoImagem2.png)
+![](https://github.com/danielmoraiscgr/WebAPiColaborativo/blob/danielDev/Imagens/WebApiColaborativoImagem2.png)
 
 Passo para buscar a graduação do professor
 
